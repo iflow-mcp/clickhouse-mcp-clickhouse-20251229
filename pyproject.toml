@@ -1,5 +1,5 @@
 [project]
-name = "mcp-clickhouse"
+name = "iflow-mcp_clickhouse-mcp-clickhouse"
 version = "0.1.13"
 description = "An MCP server for ClickHouse."
 readme = "README.md"
@@ -16,7 +16,7 @@ dependencies = [
 ]
 
 [project.scripts]
-mcp-clickhouse = "mcp_clickhouse.main:main"
+iflow-mcp-clickhouse = "mcp_clickhouse.main:main"
 
 [project.urls]
 Home = "https://github.com/ClickHouse/mcp-clickhouse"
